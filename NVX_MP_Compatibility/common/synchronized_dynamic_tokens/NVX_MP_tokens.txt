@@ -1,0 +1,9 @@
+# Novum Vexillum / Global Conflict multiplayer compatibility patch.
+#
+# Global Conflict stores these tokens in arrays. HOI4 requires every token
+# that can affect the shared simulation to be registered here; otherwise the
+# token order may differ between peers and lead to an out-of-sync state.
+rco_poster_resistance
+communist
+nationalist
+modern_armor
